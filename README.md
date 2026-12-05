@@ -1,6 +1,5 @@
-# NT-StaR: Noise- and Time-Adaptive Structural Trajectory Rectification for Diffusion-Based Joint Demosaicking and Denoising
+# NT-StaR: Noise- and Time-Adaptive Structural Trajectory Rectification for Diffusion-Based Joint Demosaicking and Denoising（AAAI'27）
 
-NT-StaR was accepted by AAAI 2027.
 
 The code is currently being organized. Coming soon.
 
